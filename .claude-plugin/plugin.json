@@ -1,0 +1,23 @@
+{
+  "name": "html-diff",
+  "version": "0.1.0",
+  "description": "GitHub PR 의 diff 를 읽기 전용 HTML 캔버스로 시각화하는 Claude Code 스킬. 30초 요약 → 논리 레이어 walkthrough → 검토 포인트 → 리뷰 관제판.",
+  "author": {
+    "name": "yeonjun-cho",
+    "url": "https://github.com/yeonjun-cho"
+  },
+  "homepage": "https://github.com/yeonjun-cho/html-diff",
+  "repository": "https://github.com/yeonjun-cho/html-diff",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "skill",
+    "code-review",
+    "diff",
+    "pull-request",
+    "html",
+    "canvas"
+  ],
+  "skills": "./skills/"
+}

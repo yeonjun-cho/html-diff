@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "html-diff",
+  "description": "PR diff HTML 캔버스 스킬 마켓플레이스",
+  "owner": {
+    "name": "yeonjun-cho",
+    "url": "https://github.com/yeonjun-cho"
+  },
+  "plugins": [
+    {
+      "name": "html-diff",
+      "description": "GitHub PR diff 를 읽기 전용 HTML 캔버스로 시각화. 30초 요약 → 레이어 walkthrough → 검토 포인트 → 리뷰 관제판.",
+      "version": "0.1.0",
+      "author": {
+        "name": "yeonjun-cho",
+        "url": "https://github.com/yeonjun-cho"
+      },
+      "source": "./",
+      "category": "productivity",
+      "tags": [
+        "skill",
+        "code-review",
+        "diff",
+        "pull-request",
+        "html",
+        "korean"
+      ]
+    }
+  ]
+}
